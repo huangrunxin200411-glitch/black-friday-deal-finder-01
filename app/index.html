@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday 2026 Deal Finder</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <span class="logo">🐶</span>
+      <div>
+        <h1>DealHound</h1>
+        <p>Black Friday &amp; Cyber Monday 2026 — every deal checked by hand</p>
+      </div>
+    </div>
+    <div class="search">
+      <input id="q" type="search" placeholder="Search products, stores…" aria-label="Search deals">
+    </div>
+  </div>
+</header>
+
+<section class="stats wrap" id="stats"></section>
+
+<section class="filters wrap" aria-label="Filters">
+  <div class="group">
+    <span class="label">Category</span>
+    <div class="chips" id="catChips"></div>
+  </div>
+  <div class="group">
+    <span class="label">Store</span>
+    <select id="storeSel" aria-label="Store"></select>
+  </div>
+  <div class="group">
+    <span class="label">Min. discount</span>
+    <select id="discSel" aria-label="Minimum discount">
+      <option value="0">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="30">30% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+  </div>
+  <div class="group">
+    <span class="label">Sort</span>
+    <select id="sortSel" aria-label="Sort">
+      <option value="discount">Biggest discount</option>
+      <option value="savings">Biggest saving ($)</option>
+      <option value="priceAsc">Lowest price</option>
+      <option value="priceDesc">Highest price</option>
+    </select>
+  </div>
+  <button id="resetBtn" type="button">Reset</button>
+</section>
+
+<main class="wrap">
+  <p class="count" id="count"></p>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>No deals match. Try clearing a filter.</p>
+</main>
+
+<footer class="wrap">
+  <h2>How a deal earns its badge</h2>
+  <p>Every price below was read from the store or a deals source that names the store on 28–29 November 2026. The badge is the verdict, not the ad:</p>
+  <ul class="legend">
+    <li><span class="badge best">BEST EVER</span> — the lowest price we could find tracked for this product, or 50%+ off.</li>
+    <li><span class="badge strong">STRONG DEAL</span> — 30–49% off a real list price.</li>
+    <li><span class="badge good">GOOD DEAL</span> — 15–29% off, worth it if you need it.</li>
+    <li><span class="badge routine">ROUTINE SALE</span> — under 15% off, or a price that drops this far most sales.</li>
+  </ul>
+  <p class="note">DealHound is an independent finder. Prices change fast on Black Friday — check the store page before you buy. “Was” is the store’s list price or the usual selling price we saw.</p>
+</footer>
+</body>
+</html>
